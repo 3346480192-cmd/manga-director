@@ -1,0 +1,4 @@
+manga-director/** -text
+SHA256SUMS.txt -text
+*.cmd -text
+README.txt -text
